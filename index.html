@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Black Bull Community</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #000;
+      color: #fff;
+      overflow-x: hidden;
+      text-align: center;
+    }
+
+    /* Background Forex Chart */
+    .chart-bg {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: -1;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    /* Running Headline */
+    .marquee {
+      width: 100%;
+      background: #00fff7;
+      color: #000;
+      font-weight: bold;
+      padding: 10px 0;
+      overflow: hidden;
+      white-space: nowrap;
+      box-shadow: 0 0 15px #00fff7;
+      position: relative;
+      z-index: 2;
+    }
+    .marquee span {
+      display: inline-block;
+      padding-left: 100%;
+      animation: marquee 12s linear infinite;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(0%); }
+      100% { transform: translateX(-100%); }
+    }
+
+    /* Main Content */
+    .content {
+      max-width: 650px;
+      margin: 80px auto;
+      padding: 25px;
+      border-radius: 20px;
+      background: rgba(0,0,0,0.7);
+      box-shadow: 0 0 30px rgba(0,255,247,0.4);
+      position: relative;
+      z-index: 2;
+    }
+    h1 {
+      color: #00fff7;
+      font-size: 28px;
+      text-shadow: 0 0 10px #00fff7;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      background: #0088ff;
+      color: white;
+      padding: 15px 25px;
+      font-size: 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      box-shadow: 0 4px 20px rgba(0,136,255,0.5);
+      transition: 0.3s;
+      cursor: pointer;
+    }
+    .btn:hover {
+      background: #0066cc;
+      box-shadow: 0 4px 25px rgba(0,136,255,0.8);
+    }
+
+    /* Popup */
+    .popup {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0,0,0,0.9);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10;
+    }
+    .popup-content {
+      background: #111;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 350px;
+      box-shadow: 0 0 30px #00fff7;
+    }
+    .popup h3 {
+      font-size: 22px;
+      color: #00fff7;
+      margin-bottom: 15px;
+    }
+    .close-btn {
+      display: inline-block;
+      margin-top: 15px;
+      color: #fff;
+      cursor: pointer;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Forex Chart -->
+  <div class="chart-bg">
+    <iframe src="https://s.tradingview.com/widgetembed/?frameElementId=tradingview_chart&symbol=EURUSD&interval=15&hidesidetoolbar=1&symboledit=1&saveimage=0&toolbarbg=f1f3f6&hideideas=1&theme=dark"
+      allowfullscreen></iframe>
+  </div>
+
+  <!-- Running Headline -->
+  <div class="marquee">
+    <span>🚀 Join our Black Bull Community to get free signals 🚀 Join our Black Bull Community to get free signals</span>
+  </div>
+
+  <!-- Main Content -->
+  <div class="content">
+    <h1>Welcome to Black Bull Community 🚀</h1>
+    <p>
+      ✅ Get Daily Free Trade Ideas <br>
+      ✅ Live Market Sessions <br>
+      ✅ Exclusive Mentorship & Guidance <br>
+      ✅ 24/7 Active Traders Community <br><br>
+      👉 Don’t miss this chance to be part of India’s fastest growing Trading Family!
+    </p>
+    <button class="btn" onclick="openPopup()">📲 Join Our Telegram</button>
+  </div>
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+    <div class="popup-content">
+      <h3>🚨 Hurry! Join Now</h3>
+      <p>Join our Telegram channel for free trading signals 📊</p>
+      <a href="https://t.me/+Vslk98Tfvw1mMzhl" target="_blank" class="btn">📲 Join Telegram Now</a>
+      <div class="close-btn" onclick="closePopup()">✖ Close</div>
+    </div>
+  </div>
+
+  <script>
+    // Auto Popup after 5 seconds
+    window.onload = function() {
+      setTimeout(() => {
+        document.getElementById('popup').style.display = 'flex';
+      }, 5000);
+    }
+
+    function openPopup() {
+      document.getElementById('popup').style.display = 'flex';
+    }
+
+    function closePopup() {
+      document.getElementById('popup').style.display = 'none';
+    }
+  </script>
+
+</body>
+</html>
